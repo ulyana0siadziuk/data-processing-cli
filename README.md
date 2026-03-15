@@ -1,1 +1,3 @@
-# data-processing-cli
+# RS School Data Processing CLI
+
+# In process...
